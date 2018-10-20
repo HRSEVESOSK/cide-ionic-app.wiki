@@ -1,4 +1,4 @@
-This user manual provides the guidance for the use of the CIDE application.
+This user manual provides the guidance for the use of the CIDE application, currently available on this url:[https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app) 
 Main purpose of this application is to support efficient execution and documentation of the inspections with the relevant environmental domain in Croatia. 
 
 This manual is in initial draft version, providing the essential information for the first testing phase.
