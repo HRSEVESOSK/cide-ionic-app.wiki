@@ -1,10 +1,18 @@
+This user manual provides the guidance for the use of the CIDE application.
+Main purpose of this application is to support efficient execution and documentation of the inspections with the relevant environmental domain in Croatia. 
+
+This manual is in initial draft version, providing the essential information for the first testing phase.
+Based on the outcomes and feedback recieved, documentation will be updated accordingly.
 
 ## User role types and rights
 ### ROLE_CIDE_ADMIN
+This role provides the full administration controll on top of the system.
 
 ### ROLE_CIDE_COORDINATOR
+Role of coordinator is used for...
 
 ### ROLE_CIDE_SMS
+This role is dedicated to the Seveso inspectors executing the inspections.
 
 ## Login 
 
