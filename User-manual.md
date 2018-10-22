@@ -3,22 +3,16 @@ CIDE will allow management of the Coordinated and specific inspections informati
 Main purpose of this application is to support efficient execution and documentation of the inspections with the relevant environmental domain in Croatia.
 
 There are currently three target users groups (roles) of the CIDE application:
-1. Specific inspector group (Currently providing the role of SMS/Seveso inspection role, but with outlook to also cover other other types of inspections like IED/emissions inspection EONTO/waste inspection VOD/water inspection, etc.)
+### ROLE_CIDE_SMS
+1. Specific inspector group:Currently providing the role of SMS/Seveso inspection role for Seveso inspectors executing the inspections. Sytem provides also outlook to cover other other types of inspections like IED/emissions inspection EONTO/waste inspection VOD/water inspection, etc.)
+### ROLE_CIDE_COORDINATOR
 2. Inspection Coordinator: Providing the possibility to insert/update of data related to the Coordinated Inspections.
-3. System administrator: Representing the role with full administration control on top of the whole application.
-
-This manual is in initial draft version, providing the essential information for the first testing phase.
-Based on the outcomes and feedback recieved, documentation will be updated accordingly.
+### ROLE_CIDE_ADMIN
+3. System administrator: Representing the role with full administration control on top of the system.
 
 ## User role types and rights
-### ROLE_CIDE_ADMIN
-This role provides the full administration controll on top of the system.
-
-### ROLE_CIDE_COORDINATOR
-Role of coordinator is used for...
-
-### ROLE_CIDE_SMS
-This role is dedicated to the Seveso inspectors executing the inspections.
+This manual is in initial draft version, providing the essential information for the first testing phase.
+Based on the outcomes and feedback recieved, documentation will be updated accordingly.
 
 ## Login 
 
