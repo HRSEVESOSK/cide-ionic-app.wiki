@@ -18,7 +18,9 @@ Based on the outcomes and feedback recieved, documentation will be updated accor
 
 ## Login 
 In order to access the application functionality, users have to authorise via Login page, entering their credentials (login and password). The credentials will be provided by the administrator.
+
 Login page url: [https://apps.klimeto.com/cide-app/#/login](https://apps.klimeto.com/cide-app/#/login)
+
 Page screeenshot:
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
 
