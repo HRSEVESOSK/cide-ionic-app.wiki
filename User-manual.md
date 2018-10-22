@@ -21,10 +21,16 @@ In order to access the application functionality, users have to authorise via Lo
 
 Login page url: [https://apps.klimeto.com/cide-app/#/login](https://apps.klimeto.com/cide-app/#/login)
 
-Page screeenshot:
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
+_Page screeenshot:_
+![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
+
+After successfull authorisation, user will access the confirmation page, providing the information relevant to his role.
+
+_Page screeenshot:_
+![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_03.PNG)
 
 ## Establishment search
+
 
 ## Coordination inspection creation
 
