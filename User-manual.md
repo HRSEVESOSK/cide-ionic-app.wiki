@@ -19,23 +19,26 @@ In order to access the application functionality, users have to authorise via Lo
 
 Login page url: [https://apps.klimeto.com/cide-app/#/login](https://apps.klimeto.com/cide-app/#/login)
 
-_Page screeenshot:_
+_Login page screeenshot:_
 ![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
 
-After successfull authorisation, user will access the confirmation page, providing the information relevant to his role.
+After successfull authorisation, user will access the home page, providing the information relevant to his role.
 
-_Page screeenshot:_
+_Home page screeenshot:_
 ![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_03.PNG)
 
 ## Establishment search
 After selecting the magnifier icon![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG), user can access the page with the establishements.
  
-_Page screeenshot:_
+_Establishements page screeenshot:_
 ![Establishments page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_04.PNG)
 
 Establishements can be searched and filtered by the Name od OIB. Establishements summary provides an information about the ID, OIB, Name of the establishement, Municipality, Address and access to the tools for specific inspections.
 
 After selecting the icon for the Tools (indicating the amount of specific inspections), ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG) user will access the page for specific inspections.
+
+_Specific page screeenshot:_
+![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
 
 
 ## Coordination inspection creation
