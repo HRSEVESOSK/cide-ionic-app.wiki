@@ -28,6 +28,9 @@ _Page screeenshot:_
 ![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_03.PNG)
 
 ## Establishment search
+After selecting the magnifier icon![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG), user can access the page with the establishements. 
+_Page screeenshot:_
+![Establishments page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_04.PNG)
 
 
 ## Coordination inspection creation
