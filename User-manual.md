@@ -24,8 +24,6 @@ Login page url: [https://apps.klimeto.com/cide-app/#/login](https://apps.klimeto
 Page screeenshot:
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
 
-
-
 ## Establishment search
 
 ## Coordination inspection creation
