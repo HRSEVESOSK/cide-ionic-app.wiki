@@ -1,8 +1,6 @@
-This user manual provides the guidance for the use of the CIDE application, currently available on this url:[https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app).
-CIDE will allow management of the Coordinated and specific inspections information as a part of the [BIFISIC system](http://pproo.azo.hr/bifisic/map.html#/?_k=ighj0c).
-Main purpose of this application is to support efficient execution and documentation of the inspections with the relevant environmental domain in Croatia.
-CIDE is responsive application allowing users to collect and update data from inspections via standard web browser as well as mobile device interface. 
+This user manual provides the guidance for the use of the CIDE application, currently available on this url:
 
+[https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app).
 
 ## User role types and rights
 There are currently three target users groups (roles) of the CIDE application:
