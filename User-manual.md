@@ -36,6 +36,10 @@ _Establishements page screeenshot:_
 Establishements can be searched and filtered by the Name od OIB. Establishements summary provides an information about the ID, OIB, Name of the establishement, Municipality, Address and access to the tools for specific inspections.
 
 ## Coordination inspection creation
+Coordination inspection can be created by the user role Inspection coordinator. After authorisation the role is visible via Home page with relevant role "ROLE_CIDE_COORDINATOR".
+
+_Coordinator home page screeenshot:_
+![Coordinator home page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_08.PNG)
 
 ## Specific inspection creation
 
