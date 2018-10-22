@@ -35,7 +35,7 @@ _Page screeenshot:_
 
 Establishements can be searched and filtered by the Name od OIB. Establishements summary provides an information about the ID, OIB, Name of the establishement, Municipality, Address and access to the tools for specific inspections.
 
-After selecting the icon for the Tools (indicating the amount of specific inspections) ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG), user will access the page for specific inspections.
+After selecting the icon for the Tools (indicating the amount of specific inspections), ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG) user will access the page for specific inspections.
 
 
 ## Coordination inspection creation
