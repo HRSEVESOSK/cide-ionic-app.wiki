@@ -28,9 +28,14 @@ _Page screeenshot:_
 ![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_03.PNG)
 
 ## Establishment search
-After selecting the magnifier icon![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG), user can access the page with the establishements. 
+After selecting the magnifier icon![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG), user can access the page with the establishements.
+ 
 _Page screeenshot:_
 ![Establishments page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_04.PNG)
+
+Establishements can be searched and filtered by the Name od OIB. Establishements summary provides an information about the ID, OIB, Name of the establishement, Municipality, Address and access to the tools for specific inspections.
+
+After selecting the icon for the Tools (indicating the amount of specific inspections) ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG), user will access the page for specific inspections.
 
 
 ## Coordination inspection creation
