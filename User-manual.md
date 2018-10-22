@@ -37,9 +37,8 @@ Establishements can be searched and filtered by the Name od OIB. Establishements
 
 After selecting the icon for the Tools (indicating the amount of specific inspections), ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG) user will access the page for specific inspections.
 
-_Specific page screeenshot:_
+_Specific inspections page screeenshot:_
 ![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
-
 
 ## Coordination inspection creation
 
