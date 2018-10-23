@@ -76,16 +76,13 @@ _Specific inspection report download screeenshot:_
 ## Filling score for a specific inspection
 
 In connection to the specific inspections, inspectors shall first select from the tools button with link to the Criteria and score sestion![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_16.PNG).
-Consequently can select particullar criterium from the available codlist values. 
+Consequently can select particullar criterium from the available codlist values. Where relevant, for each elementary criterium inspector can insert/update the note.
 
 _Specific inspection score for criteria and note download screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_14.PNG)
 
 ## Adding open issues for a specific inspection
 In order to document specific issues related to the inspections, user can document these issues via separtate section, which can be launched by the green issue button![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_17.PNG).
-
-
-Where relevant, for each elementary criterium inspector can insert/update the note.
 
 Specific inspections page screeenshot:_
 ![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
