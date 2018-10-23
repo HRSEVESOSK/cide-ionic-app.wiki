@@ -83,9 +83,7 @@ _Specific inspection score for criteria and note download screeenshot:_
 
 Where relevant, for each elementary criterium inspector can insert/update the note.
 
-After selecting the icon for the Tools (indicating the amount of specific inspections), ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG) user will access the page for specific inspections.
-
-_Specific inspections page screeenshot:_
+Specific inspections page screeenshot:_
 ![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
 
 ## Adding issues for a specific inspection
