@@ -3,7 +3,7 @@ This user manual provides the guidance for the use of the CIDE application, curr
 [https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app)
 
 ## User role types and rights
-There are currently three target users groups (roles) of the CIDE application:
+There are currently three target users groups (roles) defined within the CIDE application:
 ### 1.ROLE_CIDE_SMS
 Specific inspector group:This role offers inspectors to create and edit information related to the specific inspections (report, score and issues). Currently providing the role of SMS/Seveso inspection role for Seveso inspectors executing the inspections. Sytem provides also outlook to cover other other types of inspections like IED/emissions inspection EONTO/waste inspection VOD/water inspection, etc.).
 ### 2. ROLE_CIDE_COORDINATOR
