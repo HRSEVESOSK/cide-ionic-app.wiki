@@ -81,9 +81,11 @@ Consequently can select particullar criterium from the available codlist values.
 _Specific inspection score for criteria and note download screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_14.PNG)
 
+## Adding open issues for a specific inspection
+In order to document specific issues related to the inspections, user can document these issues via separtate section, which can be launched by the green issue button![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_17.PNG).
+
+
 Where relevant, for each elementary criterium inspector can insert/update the note.
 
 Specific inspections page screeenshot:_
 ![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
-
-## Adding open issues for a specific inspection
