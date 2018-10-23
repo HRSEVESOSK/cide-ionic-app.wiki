@@ -84,5 +84,12 @@ _Specific inspection score for criteria and note download screeenshot:_
 ## Adding open issues for a specific inspection
 In order to document specific issues related to the inspections, user can document these issues via separtate section, which can be launched by the green issue button![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_17.PNG).
 
-Specific inspections page screeenshot:_
-![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
+Inspector can create and update issues realated to the inspectio via set of attributes:
+* Issue description
+* Accomplished according to the measures/prescriptions on the inspection minutes (Yes/No)
+* Inspection conclusions/warnings – Deadline (date)
+* Inspection conclusions/warnings – Accomplished (Yes/No)
+* Indictment / misdemeanor warrant (text field -2000 characters)
+
+Open issue section screeenshot:_
+![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_18.PNG)
