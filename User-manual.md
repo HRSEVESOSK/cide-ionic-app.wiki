@@ -75,6 +75,13 @@ _Specific inspection report download screeenshot:_
 
 ## Filling score for a specific inspection
 
+In connection to the specific inspections, inspectors shall select relevant score of each particullar criterium from the available codlist values. 
+
+_Specific inspection score for criteria and note download screeenshot:_
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_14.PNG)
+
+Where relevant, for each elementary criterium inspector can insert/update the note.
+
 After selecting the icon for the Tools (indicating the amount of specific inspections), ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG) user will access the page for specific inspections.
 
 _Specific inspections page screeenshot:_
