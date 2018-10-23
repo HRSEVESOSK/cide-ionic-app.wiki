@@ -57,6 +57,11 @@ In the form for the new specific inspection, can Inspection coordinator select t
 _Specific inspection details screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_07.PNG)
 
+After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
+
+_Exampple of first Specific inspection under the Coordinated inspection screeenshot:_
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_08.PNG)
+
 ## Filling score for a specific inspection
 
 After selecting the icon for the Tools (indicating the amount of specific inspections), ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_06.PNG) user will access the page for specific inspections.
