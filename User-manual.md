@@ -60,7 +60,7 @@ _Specific inspection details screeenshot:_
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
 _Exampple of first Specific inspection under the Coordinated inspection screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_08.PNG)
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_09.PNG)
 
 ## Filling score for a specific inspection
 
