@@ -41,6 +41,11 @@ Coordination inspection can be created by the user role Inspection coordinator. 
 _Coordinator home page screeenshot:_
 ![Coordinator home page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_08.PNG)
 
+After entering into the Establishements section, coordinate can creat the new coordinated inspection via selecting the "+" sign![creating new coordinated inspection](https://github.com/HRSEVESOSK/cide-ionic-app/blob/25097d4649088582da0bff4e39dbb8b8e9281e6b/user_manual/20181023_00.PNG), Inspection coordinator can creat new Coordinated inspection.
+
+_Creating new Coordinated inspection launch screeenshot:_
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_02.PNG)
+
 ## Specific inspection creation
 
 ## Filling score for a specific inspection
