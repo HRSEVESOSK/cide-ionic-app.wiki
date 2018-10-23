@@ -75,7 +75,9 @@ _Specific inspection report download screeenshot:_
 
 ## Filling score for a specific inspection
 
-In connection to the specific inspections, inspectors shall select relevant score of each particullar criterium from the available codlist values. 
+In connection to the specific inspections, inspectors shall first select from the tools button with link to the Criteria and score sestion![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_16.PNG).
+
+select relevant score of each particullar criterium from the available codlist values. 
 
 _Specific inspection score for criteria and note download screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_14.PNG)
