@@ -1,6 +1,6 @@
 This user manual provides the guidance for the use of the CIDE application, currently available on this url:
 
-[https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app).
+[https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app)
 
 ## User role types and rights
 There are currently three target users groups (roles) of the CIDE application:
