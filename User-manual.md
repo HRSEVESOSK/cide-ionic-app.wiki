@@ -86,4 +86,4 @@ Where relevant, for each elementary criterium inspector can insert/update the no
 Specific inspections page screeenshot:_
 ![Specific inspections ](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_07.PNG)
 
-## Adding issues for a specific inspection
+## Adding open issues for a specific inspection
