@@ -59,8 +59,16 @@ _Specific inspection details screeenshot:_
 
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
-_Exampple of first Specific inspection under the Coordinated inspection screeenshot:_
+_Example of first Specific inspection under the Coordinated inspection screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_09.PNG)
+
+## Inspection report upload/download
+Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection (currently supported only for SEVESO inspections). Upload function is available under the particular Specific inspection record in the collumn "Report".
+
+_Specific inspection report upload screeenshot:_
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
+
+
 
 ## Filling score for a specific inspection
 
