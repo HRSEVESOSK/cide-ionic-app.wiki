@@ -71,11 +71,7 @@ _Specific inspection report upload screeenshot:_
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
 
 _Specific inspection report download screeenshot:_
-![](_Specific inspection report upload screeenshot:_ ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_13.PNG))
-
-
-
-
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_13.PNG)
 
 ## Filling score for a specific inspection
 
