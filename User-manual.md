@@ -22,6 +22,10 @@ Collect defined type of information for the specific inspections created by the 
 ### 3.ROLE_CIDE_ADMIN
 System administrator: Representing the role with full administration control on top of the system.
 
+This role provides the Administrator with the possibility to:
+* Create and delete the new coordinated inspection
+* Create and delete specific inspections
+
 This manual is in initial draft version, providing the essential information for the first testing phase.
 Based on the outcomes and feedback recieved, documentation will be updated accordingly.
 
