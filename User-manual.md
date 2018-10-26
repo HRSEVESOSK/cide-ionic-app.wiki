@@ -13,9 +13,10 @@ This role provides the Coordinated inspector with the possibility to:
 * Create and delete specific inspections
 
 ### 2.ROLE_CIDE_SMS
-Specific inspector group: This role offers inspectors to create and edit information related to the specific inspections (report, score and issues). 
-
-Currently providing the role of SMS/Seveso inspection role for Seveso inspectors executing the inspections. Sytem provides also outlook to cover other other types of inspections like IED/emissions inspection EONTO/waste inspection VOD/water inspection, etc.).
+Specific inspector group: This role offers Specific inspector with the possibility to:
+* Collect defined type of information for the specific inspections created by the Inspection Coordinator, particularly:
+** Report: Uploading the report (in PDF, doc and docx format)
+** Provide the Score for defined criteria and Note, where relevant 
 
 ### 3.ROLE_CIDE_ADMIN
 System administrator: Representing the role with full administration control on top of the system.
