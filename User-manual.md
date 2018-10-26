@@ -14,9 +14,9 @@ This role provides the Coordinated inspector with the possibility to:
 
 ### 2.ROLE_CIDE_SMS
 Specific inspector group: This role offers Specific inspector with the possibility to:
-* Collect defined type of information for the specific inspections created by the Inspection Coordinator, particularly:
-** Report: Uploading the report (in PDF, doc and docx format)
-** Provide the Score for defined criteria and Note, where relevant 
+Collect defined type of information for the specific inspections created by the Inspection Coordinator, particularly:
+* Report: Uploading the report (in PDF, doc and docx format)
+* Provide the Score for defined criteria and Note, where relevant 
 
 ### 3.ROLE_CIDE_ADMIN
 System administrator: Representing the role with full administration control on top of the system.
