@@ -1,5 +1,11 @@
 This user manual provides the guidance for the use of the CIDE application, currently available on this url:
 
+HAOP version:
+
+[http://pproo.azo.hr/cide/app/](http://pproo.azo.hr/cide/app/)
+
+Dev version:
+
 [https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app)
 
 ## User role types and rights
