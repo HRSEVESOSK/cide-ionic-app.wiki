@@ -5,7 +5,7 @@ CIDE application has been developed as a hybrid app and thus can be used in both
 * Authorisation
 * Establishements
 * Coordinated inspections
-* Slecific inspections
+* Specific inspections
 
 The last one displays the data and forms as fullscreen modal windows.
 
