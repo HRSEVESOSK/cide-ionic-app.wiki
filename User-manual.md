@@ -49,7 +49,7 @@ _Home page screeenshot:_
 ![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_03.PNG)
 
 ## Establishment search
-After selecting the magnifier icon,![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG) user can access the page with the establishements.
+After selecting the magnifier icon,![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_04.PNG) user can access the page with the establishements.
  
 _Establishements page screeenshot:_
 ![Establishments page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_04.PNG)
