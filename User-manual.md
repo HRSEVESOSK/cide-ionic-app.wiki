@@ -37,7 +37,7 @@ In order to access the application functionality, users have to authorise via Lo
 Login page url: [http://pproo.azo.hr/cide/app/#/login](http://pproo.azo.hr/cide/app/#/login)
 
 _Login page screeenshot:_
-![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
+![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_01.PNG) 
 
 After successfull authorisation, user will access the home page, providing the information relevant to his role.
 
