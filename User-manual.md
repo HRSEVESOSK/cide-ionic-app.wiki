@@ -4,10 +4,6 @@ HAOP version:
 
 [http://pproo.azo.hr/cide/app/](http://pproo.azo.hr/cide/app/)
 
-Dev version:
-
-[https://apps.klimeto.com/cide-app](https://apps.klimeto.com/cide-app)
-
 ## User role types and rights
 There are currently three target users groups (roles) defined within the CIDE application:
 
@@ -38,7 +34,7 @@ Based on the outcomes and feedback recieved, documentation will be updated accor
 ## Login 
 In order to access the application functionality, users have to authorise via Login page, entering their credentials (login and password). The credentials will be provided by the administrator.
 
-Login page url: [https://apps.klimeto.com/cide-app/#/login](https://apps.klimeto.com/cide-app/#/login)
+Login page url: [http://pproo.azo.hr/cide/app/#/login](http://pproo.azo.hr/cide/app/#/login)
 
 _Login page screeenshot:_
 ![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_02.PNG) 
