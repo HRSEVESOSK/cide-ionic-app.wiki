@@ -8,28 +8,30 @@ HAOP version:
 There are currently three target users groups (roles) defined within the CIDE application:
 
 ### 1. ROLE_CIDE_COORDINATOR
-Inspection Coordinator: Providing the possibility to insert/delete the data related to the Coordinated Inspections.
+Inspection Coordinator: Providing the possibility to create the Coordinated Inspections and to read the Inspection records filled by the Specific Inspectors. Coordinator can delete an inspection that has no saved records yet.
 
 This role provides the Coordinated inspector with the possibility to:
-* Create and delete the new coordinated inspection
-* Create and delete specific inspections
+* Create a new coordinated inspection
+* create a new specific inspection 
+* delete a coordinated and/or specific inspection that has no saved records
 
 ### 2.ROLE_CIDE_SMS
 Specific inspector group: This role offers Specific inspector with the possibility to:
 Collect defined type of information for the specific inspections created by the Inspection Coordinator, particularly:
-* Report: Uploading the report (in PDF, doc and docx format)
 * Provide the Score for defined criteria and Note, where relevant
 * Provide the information about the Open issues 
+* Report: Uploading the report (in PDF, doc and docx format)
 
 ### 3.ROLE_CIDE_ADMIN
 System administrator: Representing the role with full administration control on top of the system.
 
 This role provides the Administrator with the possibility to:
-* Create and delete the new coordinated inspection
-* Create and delete specific inspections
+* Create a new coordinated inspection
+* create a new specific inspection 
+* delete a coordinated and/or specific inspection that has no saved records
 
-This manual is in initial draft version, providing the essential information for the first testing phase.
-Based on the outcomes and feedback recieved, documentation will be updated accordingly.
+This manual is still a draft version, providing the information for the further testing phase.
+Based on the outcomes and feedback received, documentation will be updated accordingly.
 
 ## Login 
 In order to access the application functionality, users have to authorise via Login page, entering their credentials (login and password). The credentials will be provided by the administrator.
