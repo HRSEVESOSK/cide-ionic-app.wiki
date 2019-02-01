@@ -77,8 +77,8 @@ After creating the new Coordinated inspection, Coordinated inspector can create 
 In the form for the new specific inspection, Inspection coordinator selects type of inspection (there are 13 different types of specific inspection under the coordinated inspections) and automatically the relevant organisation responsible for the particular Specific inspection is assigned.
 
 _Specific inspection details screeenshot:_
+![SI Details](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/select_spec_insp.png)
 
-insert image file:  cide-ionic-app/user_manual/select_spec_insp.png
 
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
