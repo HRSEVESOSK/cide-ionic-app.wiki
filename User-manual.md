@@ -56,15 +56,15 @@ After selecting the magnifier icon,![magnifier icon](https://github.com/HRSEVESO
 _Establishements page screeenshot:_
 ![Establishments page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_04.PNG)
 
-Establishements can be searched and filtered by the Name od OIB. Establishements summary provides an information about the ID, OIB, Name of the establishement, Municipality, Address and access to the tools for specific inspections.
+Establishements can be searched and filtered by the Name or by OIB. Establishements summary provides an information about the ID, OIB, Name of the establishement, Municipality, Address and access to the tools for specific inspections.
 
-## Coordination inspection creation
+## Coordinated inspection creation
 Coordination inspection can be created by the user role Inspection coordinator. After authorisation the role is visible via Home page with relevant role "ROLE_CIDE_COORDINATOR".
 
 _Coordinator home page screeenshot:_
 ![Coordinator home page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_08.PNG)
 
-After entering into the Establishements section, coordinate can creat the new coordinated inspection via selecting the "+" sign![creating new coordinated inspection](https://github.com/HRSEVESOSK/cide-ionic-app/blob/25097d4649088582da0bff4e39dbb8b8e9281e6b/user_manual/20181023_00.PNG), Inspection coordinator can creat new Coordinated inspection.
+After entering into the Establishements section, coordinator can creat the new coordinated inspection via selecting the "+" sign![creating new coordinated inspection](https://github.com/HRSEVESOSK/cide-ionic-app/blob/25097d4649088582da0bff4e39dbb8b8e9281e6b/user_manual/20181023_00.PNG), Inspection coordinator can creat new Coordinated inspection.
 
 _Creating new Coordinated inspection screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_02.PNG)
