@@ -67,23 +67,28 @@ _Coordinator home page screeenshot:_
 After entering into the Establishements section, coordinator can creat the new coordinated inspection via selecting the "+" sign![creating new coordinated inspection](https://github.com/HRSEVESOSK/cide-ionic-app/blob/25097d4649088582da0bff4e39dbb8b8e9281e6b/user_manual/20181023_00.PNG), Inspection coordinator can creat new Coordinated inspection.
 
 _Creating new Coordinated inspection screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_02.PNG)
+insert image file:  cide-ionic-app/user_manual/insert_coord_insp.png
+
 
 ## Specific inspection creation
 After creating the new Coordinated inspection, Coordinated inspector can create the new Specific inspection.
 
-In the form for the new specific inspection, can Inspection coordinator select type of inspection (currently only SEVESO and IED inspection are supported) and than assigns the relevant organisation responsible for the particular Specific inspection.
+insert image file:  cide-ionic-app/user_manual/new_coord_insp.png
+
+In the form for the new specific inspection, Inspection coordinator selects type of inspection (there are 13 different types of specific inspection under the coordinated inspections) and automatically the relevant organisation responsible for the particular Specific inspection is assigned.
 
 _Specific inspection details screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_07.PNG)
+
+insert image file:  cide-ionic-app/user_manual/select_spec_insp.png
 
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
 _Example of first Specific inspection under the Coordinated inspection screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_09.PNG)
+insert image file:  cide-ionic-app/user_manual/spec_insp_synt.png
+
 
 ## Inspection report upload/download
-Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection (currently supported only for SEVESO inspections). Upload function is available under the particular Specific inspection record in the collumn "Report".
+Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
 
 _Specific inspection report upload screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
