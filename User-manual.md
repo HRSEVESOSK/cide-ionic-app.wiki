@@ -79,20 +79,16 @@ In the form for the new specific inspection, Inspection coordinator selects type
 _Specific inspection details screeenshot:_
 ![SI Details](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/select_spec_insp.png)
 
-
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
 _Example of first Specific inspection under the Coordinated inspection screeenshot:_
 ![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/spec_insp_synt.png)
-
 
 ## Inspection report upload/download
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
 
 _Specific inspection report upload screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
-
-
 
 
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
@@ -106,7 +102,7 @@ In connection to the specific inspections, inspectors shall first select from th
 Consequently can select particullar criterium from the available codlist values. Where relevant, for each elementary criterium inspector can insert/update the note.
 
 _Specific inspection score for criteria and note download screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_14.PNG)
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_01.png)
 
 ## Adding open issues for a specific inspection
 In order to document specific issues related to the inspections, user can document these issues via separtate section, which can be launched by the green issue button![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_17.PNG).
