@@ -72,9 +72,6 @@ _Creating new Coordinated inspection screeenshot:_
 ## Specific inspection creation
 After creating the new Coordinated inspection, Coordinated inspector can create the new Specific inspection.
 
-_Specific inspection creation screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/user_manual/insert_spec_insp.png)
-
 In the form for the new specific inspection, can Inspection coordinator select type of inspection (currently only SEVESO and IED inspection are supported) and than assigns the relevant organisation responsible for the particular Specific inspection.
 
 _Specific inspection details screeenshot:_
