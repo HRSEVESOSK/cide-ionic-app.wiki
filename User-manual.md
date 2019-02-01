@@ -115,5 +115,5 @@ Inspector can create and update issues realated to the inspectio via set of attr
 * Indictment / misdemeanor warrant (text field -2000 characters)
 
 Open issue section screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02)
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02.PNG)
 
