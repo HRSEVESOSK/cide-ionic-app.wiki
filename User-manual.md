@@ -68,6 +68,7 @@ After entering into the Establishements section, coordinator can creat the new c
 
 _Creating new Coordinated inspection screeenshot:_
 ![Creating new CI] (https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/insert_coord_insp.png)
+![Coordinator home page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/insert_coord_insp.png)
 
 
 ## Specific inspection creation
