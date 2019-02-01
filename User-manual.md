@@ -86,12 +86,15 @@ After filling up the information for the Specific inspection, summary table alre
 _Example of first Specific inspection under the Coordinated inspection screeenshot:_
 insert image file:  cide-ionic-app/user_manual/spec_insp_synt.png
 
+ cide-ionic-app/user_manual/spec_insp_synt.png
+
 
 ## Inspection report upload/download
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
 
 _Specific inspection report upload screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
+
 
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
 
