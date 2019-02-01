@@ -96,6 +96,8 @@ _Specific inspection report upload screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
 
 
+
+
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
 
 _Specific inspection report download screeenshot:_
@@ -121,3 +123,4 @@ Inspector can create and update issues realated to the inspectio via set of attr
 
 Open issue section screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_18.PNG)
+
