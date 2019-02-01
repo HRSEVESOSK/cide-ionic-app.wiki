@@ -68,13 +68,11 @@ After entering into the Establishements section, coordinator can creat the new c
 
 _Creating new Coordinated inspection screeenshot:_
 ![Creating new CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/insert_coord_insp.png)
-![Coordinator home page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/insert_coord_insp.png)
-
 
 ## Specific inspection creation
 After creating the new Coordinated inspection, Coordinated inspector can create the new Specific inspection.
+![Creating new SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/new_coord_insp.png)
 
-insert image file:  cide-ionic-app/user_manual/new_coord_insp.png
 
 In the form for the new specific inspection, Inspection coordinator selects type of inspection (there are 13 different types of specific inspection under the coordinated inspections) and automatically the relevant organisation responsible for the particular Specific inspection is assigned.
 
