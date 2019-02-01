@@ -83,9 +83,7 @@ _Specific inspection details screeenshot:_
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
 _Example of first Specific inspection under the Coordinated inspection screeenshot:_
-insert image file:  cide-ionic-app/user_manual/spec_insp_synt.png
-
- cide-ionic-app/user_manual/spec_insp_synt.png
+![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/spec_insp_synt.png)
 
 
 ## Inspection report upload/download
