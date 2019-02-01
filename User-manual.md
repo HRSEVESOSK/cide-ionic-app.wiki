@@ -117,3 +117,8 @@ Inspector can create and update issues realated to the inspectio via set of attr
 Open issue section screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02.PNG)
 
+## Specific inspection delete
+If needed, specific inspection can be deleted. This can be done by the delete icon under the particular specific inspection only by the Admin or Coordinator.
+How to delete the specific inspection:_ 
+![Creating new SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_03.png)
+
