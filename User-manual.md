@@ -84,19 +84,19 @@ _Snap 8: Specific inspection details:_
 
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
-_Snap 8: Example of first Specific inspection under the Coordinated inspection:_
+_Snap 9: Example of first Specific inspection under the Coordinated inspection:_
 ![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/spec_insp_synt.png)
 
 ## Inspection report upload/download
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
 
-_Snap 9: Specific inspection report upload:_
+_Snap 10: Specific inspection report upload:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
 
 
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
 
-_Snap 10: Specific inspection report download screeenshot:_
+_Snap 11: Specific inspection report download screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_13.PNG)
 
 ## Filling score for a specific inspection
@@ -104,7 +104,7 @@ _Snap 10: Specific inspection report download screeenshot:_
 In connection to the specific inspections, inspectors shall first select from the tools button with link to the Criteria and score sestion![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_16.PNG).
 Consequently can select particullar criterium from the available codlist values. Where relevant, for each elementary criterium inspector can insert/update the note.
 
-_Snap 11: Specific inspection score for criteria and note download:_
+_Snap 12: Specific inspection score for criteria and note download:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_01.png)
 
 ## Adding open issues for a specific inspection
@@ -117,12 +117,12 @@ Inspector can create and update issues realated to the inspectio via set of attr
 * Inspection conclusions/warnings – Accomplished (Yes/No)
 * Indictment / misdemeanor warrant (text field -2000 characters)
 
-_Snap 12: Open issue section screeenshot:_
+_Snap 13: Open issue section screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02.PNG)
 
 ## Specific inspection delete
 If needed, specific inspection can be deleted. This can be done by the delete icon under the particular specific inspection only by the Admin or Coordinator.
-_Snap 13: How to delete the specific inspection:_ 
+_Snap 14: How to delete the specific inspection:_ 
 ![Deleting SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_03.PNG)
 
 
