@@ -122,6 +122,7 @@ _Snap 13: Open issue section screeenshot:_
 
 ## Specific inspection delete
 If needed, specific inspection can be deleted. This can be done by the delete icon under the particular specific inspection only by the Admin or Coordinator.
+
 _Snap 14: How to delete the specific inspection:_ 
 ![Deleting SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_03.PNG)
 
