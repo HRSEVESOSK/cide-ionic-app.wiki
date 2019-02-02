@@ -49,7 +49,7 @@ _Snap 2: EN Login page:_
 After successfull authorisation, user will access the home page, providing the information relevant to his role.
 
 _Snap 3: Home page:_
-![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_03.PNG)
+![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190202_01.PNG)
 
 ## Establishment search
 After selecting the magnifier icon,![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG) user can access the page with the establishements.
