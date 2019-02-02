@@ -62,39 +62,41 @@ Establishements can be searched and filtered by the Name or by OIB. Establisheme
 ## Coordinated inspection creation
 Coordination inspection can be created by the user role Inspection coordinator. After authorisation the role is visible via Home page with relevant role "ROLE_CIDE_COORDINATOR".
 
-_Coordinator home page screeenshot:_
+_Snap 5:Coordinator home page:_
 ![Coordinator home page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_03.PNG)
 
 After entering into the Establishements section, coordinator can creat the new coordinated inspection via selecting the "+" sign![creating new coordinated inspection](https://github.com/HRSEVESOSK/cide-ionic-app/blob/25097d4649088582da0bff4e39dbb8b8e9281e6b/user_manual/20181023_00.PNG), Inspection coordinator can creat new Coordinated inspection.
 
-_Creating new Coordinated inspection screeenshot:_
+_Snap 6: Creating new Coordinated inspection:_
 ![Creating new CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/insert_coord_insp.png)
 
 ## Specific inspection creation
 After creating the new Coordinated inspection, Coordinated inspector can create the new Specific inspection.
+
+_Snap 7: Creating new Specific inspection:_
 ![Creating new SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/new_coord_insp.png)
 
 
 In the form for the new specific inspection, Inspection coordinator selects type of inspection (there are 13 different types of specific inspection under the coordinated inspections) and automatically the relevant organisation responsible for the particular Specific inspection is assigned.
 
-_Specific inspection details screeenshot:_
+_Snap 8: Specific inspection details:_
 ![SI Details](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/select_spec_insp.png)
 
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
-_Example of first Specific inspection under the Coordinated inspection screeenshot:_
+_Snap 8: Example of first Specific inspection under the Coordinated inspection:_
 ![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/spec_insp_synt.png)
 
 ## Inspection report upload/download
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
 
-_Specific inspection report upload screeenshot:_
+_Snap 9: Specific inspection report upload:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
 
 
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
 
-_Specific inspection report download screeenshot:_
+_Snap 10: Specific inspection report download screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_13.PNG)
 
 ## Filling score for a specific inspection
@@ -102,7 +104,7 @@ _Specific inspection report download screeenshot:_
 In connection to the specific inspections, inspectors shall first select from the tools button with link to the Criteria and score sestion![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_16.PNG).
 Consequently can select particullar criterium from the available codlist values. Where relevant, for each elementary criterium inspector can insert/update the note.
 
-_Specific inspection score for criteria and note download screeenshot:_
+_Snap 11: Specific inspection score for criteria and note download:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_01.png)
 
 ## Adding open issues for a specific inspection
@@ -115,12 +117,12 @@ Inspector can create and update issues realated to the inspectio via set of attr
 * Inspection conclusions/warnings – Accomplished (Yes/No)
 * Indictment / misdemeanor warrant (text field -2000 characters)
 
-Open issue section screeenshot:_
+_Snap 12: Open issue section screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02.PNG)
 
 ## Specific inspection delete
 If needed, specific inspection can be deleted. This can be done by the delete icon under the particular specific inspection only by the Admin or Coordinator.
-How to delete the specific inspection:_ 
+_Snap 13: How to delete the specific inspection:_ 
 ![Deleting SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_03.PNG)
 
 
