@@ -34,25 +34,25 @@ This manual is still a draft version, providing the information for the further 
 Based on the outcomes and feedback received, documentation will be updated accordingly.
 
 ## Login 
-In order to access the application functionality, users have to authorise via Login page (see Snap 1), entering their credentials (login and password). The credentials will be provided by the administrator.
+In order to access the application functionality, users have to authorise via Login page, entering their credentials (login and password). The credentials will be provided by the administrator.
 
 Login page url: [http://pproo.azo.hr/cide/app/#/login](http://pproo.azo.hr/cide/app/#/login)
 
 _Snap 1: Login page:_
 ![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_01.PNG) 
 
-Default version of the app is availabe in Croatian language. There is also possibility to switch into the English version of the application (see Snap 2), using the Swith button (highligted in yellow on next image)
+Default version of the app is availabe in Croatian language. There is also possibility to switch into the English version of the application, using the Swith button (highligted in yellow on next image)
 
 _Snap 2: EN Login page:_
 ![Login page English](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_02.PNG) 
 
-After successfull authorisation, user will access the home page (see Snap 3), providing the information relevant to his role.
+After successfull authorisation, user will access the home page, providing the information relevant to his role.
 
 _Snap 3: Home page:_
 ![Confirmation page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_03.PNG)
 
 ## Establishment search
-After selecting the magnifier icon,![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG) user can access the page with the establishements (see Snap 4).
+After selecting the magnifier icon,![magnifier icon](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181022_05.PNG) user can access the page with the establishements.
  
 _Snap 4: Establishements page screeenshot:_
 ![Establishments page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_04.PNG)
@@ -120,10 +120,11 @@ Inspector can create and update issues realated to the inspectio via set of attr
 _Snap 13: Open issue section screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02.PNG)
 
-## Specific inspection delete
+## Deleting Specific inspection
 If needed, specific inspection can be deleted. This can be done by the delete icon under the particular specific inspection only by the Admin or Coordinator.
 
 _Snap 14: How to delete the specific inspection:_ 
 ![Deleting SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_03.PNG)
+Note: Specific inspection can be deleted only till information about the score and issue is inserted.
 
 
