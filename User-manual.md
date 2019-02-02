@@ -34,11 +34,11 @@ This manual is still a draft version, providing the information for the further 
 Based on the outcomes and feedback received, documentation will be updated accordingly.
 
 ## Login 
-In order to access the application functionality, users have to authorise via Login page, entering their credentials (login and password). The credentials will be provided by the administrator.
+In order to access the application functionality, users have to authorise via Login page (see Snap 1), entering their credentials (login and password). The credentials will be provided by the administrator.
 
 Login page url: [http://pproo.azo.hr/cide/app/#/login](http://pproo.azo.hr/cide/app/#/login)
 
-_Login page screeenshot:_
+_Snapr 1: Login page screeenshot:_
 ![Login page](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190131_01.PNG) 
 
 Default version of the app is availabe in Croatian language. There is also possibility to switch into the English version of the application, using the Swith button (highligted in yellow on next image)
