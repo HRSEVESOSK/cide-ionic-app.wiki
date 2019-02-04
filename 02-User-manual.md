@@ -84,6 +84,8 @@ _Snap 8: Specific inspection details:_
 
 After filling up the information for the Specific inspection, summary table already contains the information about the first specific inspection for the particular Coordinated inspection.
 
+Based on the type of the specific inspection selection appropriate organisation will be assigned based on the "[List of specific inspections and the corresponding institutions](https://github.com/HRSEVESOSK/cide-ionic-app/wiki/03-List-of-specific-inspections-and-the-corresponding-institutions)". 
+
 _Snap 9: Example of first Specific inspection under the Coordinated inspection:_
 ![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/spec_insp_synt.png)
 
