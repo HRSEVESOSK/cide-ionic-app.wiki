@@ -30,8 +30,8 @@ This role provides the Administrator with the possibility to:
 * create a new specific inspection 
 * delete a coordinated and/or specific inspection that has no saved records
 
-This manual is still a draft version, providing the information for the further testing phase.
-Based on the outcomes and feedback received, documentation will be updated accordingly.
+This manual is still a draft version, providing the information for the further testing and operational deployment phase.
+Based on the outcomes and feedback received, documentation will be updated.
 
 ## Login 
 In order to access the application functionality, users have to authorise via Login page, entering their credentials (login and password). The credentials will be provided by the administrator.
