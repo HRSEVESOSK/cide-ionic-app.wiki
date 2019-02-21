@@ -2,7 +2,7 @@ This user manual provides the guidance for the use of the CIDE application, curr
 
 HAOP version:
 
-[http://pproo.azo.hr/cide/app/](http://pproo.azo.hr/cide/app/)
+[https://pproo.azo.hr/cide/app/](https://pproo.azo.hr/cide/app/)
 
 ## User role types and rights
 There are currently three target users groups (roles) defined within the CIDE application:
