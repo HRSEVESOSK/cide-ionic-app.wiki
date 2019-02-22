@@ -98,7 +98,7 @@ _Snap 10: Specific inspection report upload:_
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
 
 _Snap 11: Specific inspection report download screeenshot:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_13.PNG)
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/Snap_11.png)
 
 ## Filling score for a specific inspection
 
