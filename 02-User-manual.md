@@ -86,7 +86,7 @@ After filling up the information for the Specific inspection, summary table alre
 Based on the type of the specific inspection selection appropriate organisation will be assigned based on the "[List of specific inspections and the corresponding institutions](https://github.com/HRSEVESOSK/cide-ionic-app/wiki/03-List-of-specific-inspections-and-the-corresponding-institutions)". 
 
 _Snap 9: Example of first Specific inspection under the Coordinated inspection:_
-![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/Snap 9.png)
+![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/Snap_9.png)
 
 ## Inspection report upload/download
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
