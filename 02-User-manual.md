@@ -92,7 +92,7 @@ _Snap 9: Example of first Specific inspection under the Coordinated inspection:_
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
 
 _Snap 10: Specific inspection report upload:_
-![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20181023_10.PNG)
+![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/Snap_10.png)
 
 
 In order to access already uploaded Specific inspection report, user can click download botton and save report on local drive.
