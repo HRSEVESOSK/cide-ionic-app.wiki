@@ -76,7 +76,6 @@ After creating the new Coordinated inspection, Coordinated inspector can create 
 _Snap 7: Creating new Specific inspection:_
 ![Creating new SI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/Snap_7.png)
 
-
 In the form for the new specific inspection, Inspection coordinator selects type of inspection (there are 13 different types of specific inspection under the coordinated inspections) and automatically the relevant organisation responsible for the particular Specific inspection is assigned.
 
 _Snap 8: Specific inspection details:_
@@ -87,7 +86,7 @@ After filling up the information for the Specific inspection, summary table alre
 Based on the type of the specific inspection selection appropriate organisation will be assigned based on the "[List of specific inspections and the corresponding institutions](https://github.com/HRSEVESOSK/cide-ionic-app/wiki/03-List-of-specific-inspections-and-the-corresponding-institutions)". 
 
 _Snap 9: Example of first Specific inspection under the Coordinated inspection:_
-![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/spec_insp_synt.png)
+![First SI under CI](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/Snap 9.png)
 
 ## Inspection report upload/download
 Specific inspection final report can be uploaded by the Specific inspector for particular Specific inspection. Upload function is available under the particular Specific inspection record in the collumn "Report".
