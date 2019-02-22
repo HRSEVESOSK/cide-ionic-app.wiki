@@ -9,5 +9,5 @@ CIDE application has been developed as a hybrid app and thus can be used in both
 
 The last one displays the data and forms as fullscreen modal windows.
 
-Further details are available via [User manual](https://github.com/HRSEVESOSK/cide-ionic-app/wiki/User-manual).
+Further details are available via [User manual](https://github.com/HRSEVESOSK/cide-ionic-app/wiki/02-User-manual).
 
