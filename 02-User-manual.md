@@ -116,7 +116,7 @@ Inspector can create and update issues related to the inspection via set of attr
 * accomplished according to the measures/prescriptions on the inspection minutes (Yes/No)
 * deadline (date)
 * administrative measure (decision) – accomplished (Yes/No)
-* indictment / misdemeanor warrant (text field-2000 characters)
+* information to court/misdemeanor warrant (text field-2000 characters)
 
 _Snap 13: Open issue section screeenshot:_
 ![](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/20190201_02.PNG)
