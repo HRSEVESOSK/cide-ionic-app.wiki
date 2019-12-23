@@ -1,8 +1,13 @@
+CIDE User Manual (English version)
+
 This user manual provides the guidance for the use of the CIDE application, currently available on this url:
 
-HAOP version:
-
 [https://pproo.azo.hr/cide/app/](https://pproo.azo.hr/cide/app/)
+
+User manual, English version download:
+* [CIDE_user_manual.docx](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/CIDE_user_manual.docx)
+* [CIDE_user_manual.pdf](https://github.com/HRSEVESOSK/cide-ionic-app/blob/master/user_manual/CIDE_user_manual.pdf)
+
 
 ## User role types and rights
 There are currently three target users groups (roles) defined within the CIDE application:
